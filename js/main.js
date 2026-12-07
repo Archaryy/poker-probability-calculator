@@ -585,7 +585,7 @@ EXAMPLES.forEach(hand => {
   button.type = 'button';
   button.className = 'btn sm';
   button.textContent = hand.name;
-  button.addEventListener('click', () => loadHand(hand));
+  button.addEventListener('click', () => { loadHand(hand); if (phone.matches) setTab('odds'); });
   $('scen').appendChild(button);
 });
 $('btn-reset').addEventListener('click', () => {

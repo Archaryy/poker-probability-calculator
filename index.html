@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
   <title>CardCraft Studio - Poker Odds Calculator</title>
-  <meta name="theme-color" content="#020617">
+  <meta name="theme-color" content="#0d0f12">
   <meta name="description" content="Texas Hold'em win odds, pot odds and call-or-fold in one glance.">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="assets/icons/icon-192.svg" type="image/svg+xml">
@@ -32,9 +32,8 @@
   </header>
   <div class="hint" id="tour-hint" hidden>
     <p><b>New here?</b> A 40-second tour shows how to enter a hand and read the answer.</p>
-    <section class="scen" aria-label="Example hands" id="scen"><span class="lbl">Try a hand</span></section>
-    <button type="button" class="btn primary" id="hint-go">Start the tour</button>
-    <button type="button" class="btn ghost" id="hint-no">No thanks</button>
+    <button type="button" class="btn sm primary" id="hint-go">Start the tour</button>
+    <button type="button" class="btn sm ghost" id="hint-no">No thanks</button>
   </div>
   <div class="studio">
     <div class="col">
@@ -135,7 +134,7 @@
     </div>
       <aside class="result" id="decision">
         <div class="verdict" id="verdict-box" aria-live="polite">
-          <span class="lbl">4 &middot; Your decision</span>
+          <span class="lbl">Your decision</span>
           <div class="verdict-row">
             <div>
               <div class="v-tag" id="v-tag">Pick your hand</div>
@@ -221,6 +220,11 @@
           <div class="learn-body"><ol id="why-list"><li>Fill in your cards to see the working here.</li></ol></div>
         </details>
 
+        <details class="learn" id="examples" open>
+          <summary>Try an example hand</summary>
+          <div class="learn-body"><div class="scen" id="scen"></div></div>
+        </details>
+
         <details class="learn" id="words">
           <summary>Poker words, explained</summary>
           <div class="learn-body">
@@ -264,7 +268,7 @@
 </nav>
 <button type="button" class="dock" id="dock" data-tone="pending" aria-label="Show full odds and decision">
   <span><span class="dock-tag" id="dock-tag">Pick your hand</span><br><span class="dock-sub" id="dock-sub">&nbsp;</span></span>
-  <span class="dock-go" aria-hidden="true">DETAILS &#9650;</span>
+  <span class="dock-go" aria-hidden="true">Details &#9650;</span>
 </button>
 <div class="tour" id="tour" hidden>
   <div class="tour-hole" id="tour-hole"></div>
